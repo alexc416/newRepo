@@ -9,7 +9,7 @@ import SwiftUI
 
 struct otherview: View {
     var body: some View {
-        Text("This is another view!")
+        
     }
 }
 
