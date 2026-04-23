@@ -11,7 +11,7 @@ struct SomeIcon: View {
     var body: some View {
         Image(systemName: "flag")
             .imageScale(.medium)
-            .foregroundStyle(.tint)
+            .foregroundStyle(.red)
     }
 }
 
