@@ -14,6 +14,7 @@ struct ContentView: View {
                 .imageScale(.medium)
                 .foregroundStyle(.tint)
             Text("Hello, having fun with git")
+            SomeIcon()
         }
         .padding()
     }
